@@ -10,6 +10,10 @@ ditanyakan ke pemilik akun sebelum dilanjutkan. Semua path file relatif terhadap
 
 ---
 
+**Sebelum mulai, baca `campaign-brief.md`** untuk memahami produknya: fitur, batas, syarat API key, dan daftar
+klaim yang boleh dan yang harus dihindari. Kalau ada yang berbeda dengan dokumen ini (link penjualan, garansi),
+yang berlaku adalah dokumen ini dan `landing-scalev/copy.md`.
+
 ## 0. Aturan untuk agen
 
 1. **Jangan publish** landing page maupun kampanye sebelum pemilik akun menyetujui ringkasannya (A7 dan langkah 7).

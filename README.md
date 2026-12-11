@@ -2,10 +2,12 @@
 
 Bahan untuk Muse AI: memperbarui landing page Scalev, lalu menyusun iklan carousel di Meta Ads Manager.
 
-**Mulai dari [`landing-scalev/muse-guide.md`](landing-scalev/muse-guide.md)** dan ikuti urutannya.
+1. **Baca [`campaign-brief.md`](campaign-brief.md)** untuk memahami produknya.
+2. **Kerjakan [`landing-scalev/muse-guide.md`](landing-scalev/muse-guide.md)** sesuai urutannya.
 
 | File | Isi |
 |---|---|
+| `campaign-brief.md` | Penjelasan produk: fitur, alur pakai, syarat dan batas, klaim aman, FAQ |
 | `landing-scalev/muse-guide.md` | Instruksi utama: Bagian A (Scalev) lalu Bagian B (Meta Ads) |
 | `landing-scalev/copy.md` | Teks landing page per blok, pengaturan SEO, dan teks iklan |
 | `landing-scalev/og-image.png` | Gambar share link (1200×630) |
