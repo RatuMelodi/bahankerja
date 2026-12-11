@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AudioDNA landing page preview</title>
+<meta name="claude:search" content="A mobile-first sales landing page preview for AudioDNA, a tool that turns a reference song into a Suno style prompt and new lyrics. Visitors read the problem, see real app screenshots, the feature list, requirements, price, FAQ and a buy button. Dark obsidian background with a gold accent, like a product sales page for Meta ads traffic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direct, warm, Indonesian creator talk; facts over hype
+   IDEA: the app's own result card; the page reads like AudioDNA's output panel
+   PICTURE: real app screenshots in a glowing frame, right under the first button
+   COLOUR and TYPE: AudioDNA brand, obsidian #0d0f17, surface #141824, gold #ff9e00; Plus Jakarta Sans
+   LAYOUT: one centred column (mobile first, Meta ads traffic), price card and FAQ as panels */
+:root{color-scheme:light dark;--bg:light-dark(#faf8f4,#0d0f17);--sf:light-dark(#fff,#141824);--ink:light-dark(#18181b,#eef0f4);--mut:light-dark(#5c5f6a,#9aa3b5);--line:light-dark(#e4e0d8,#222a3d);--acc:light-dark(#f5a00b,#ff9e00);--acct:light-dark(#9a5800,#ff9e00);--on:#0d0f17}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,6vw,72px) max(5vw,18px)}
+.wrap{max-width:680px;margin:0 auto}
+h1,h2{line-height:1.08;text-wrap:balance;margin:0 0 14px;font-weight:800}
+h1{font-size:clamp(40px,9vw,60px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,5.5vw,38px);letter-spacing:-.01em}
+p{margin:0 0 14px}
+.lede{font-size:18px;color:var(--mut)}
+.hero{background:radial-gradient(120% 70% at 50% 0%,color-mix(in srgb,var(--acc) 22%,transparent),transparent 70%)}
+.price{display:flex;align-items:baseline;gap:12px;margin:22px 0 14px;white-space:nowrap;flex-wrap:wrap}
+.price s{color:var(--mut);font-size:18px}
+.price b{font-size:34px;color:var(--acct)}
+.price span{color:var(--mut)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:14px 24px;border-radius:14px;background:var(--acc);color:var(--on);font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 10px 30px -10px var(--acc);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.note{font-size:14px;color:var(--mut);text-align:center;margin:10px 0 0}
+.shot{margin:32px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--sf);box-shadow:0 30px 60px -30px color-mix(in srgb,var(--acc) 55%,transparent)}
+.shot img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--mut);padding:12px 16px;border-top:1px solid var(--line)}
+.alt{background:var(--sf);border-block:1px solid var(--line)}
+.steps{list-style:none;padding:0;margin:20px 0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--on);font-weight:800;font-size:18px}
+.feat{list-style:none;padding:0;margin:20px 0 28px;display:grid;gap:4px}
+.feat li{padding:14px 0 14px 34px;border-bottom:1px solid var(--line);position:relative}
+.feat li::before{content:"";position:absolute;left:4px;top:21px;width:14px;height:8px;border:solid var(--acct);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.feat b{display:block}
+.feat span{color:var(--mut);font-size:15px}
+.need{display:grid;gap:12px;margin:18px 0}
+.need div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card{background:var(--sf);border:2px solid var(--acc);border-radius:22px;padding:clamp(22px,5vw,36px);text-align:left}
+.card .price{margin-top:4px}
+.card ul{padding-left:20px;margin:6px 0 22px}
+.card li{margin:6px 0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 28px 16px 0;font-weight:600;list-style:none;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:22px;color:var(--acct)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--mut)}
+.end{text-align:center}
+.small{font-size:13px;color:var(--mut)}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:space-between;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky .btn{min-height:48px;font-size:16px;padding:10px 18px;flex:none}
+.sticky div{font-size:14px;line-height:1.3}.sticky b{color:var(--acct);font-size:18px}
+@media(prefers-reduced-motion:reduce){.btn,.sticky{transition:none}}
+@media(min-width:900px){.sticky{display:none}}
+</style>
+</head>
+<body>
+
+<section class="band hero"><div class="wrap">
+<h1>Stop tebak prompt Suno.</h1>
+<p class="lede">Tempel link YouTube lagu yang kamu suka. AudioDNA menuliskan style prompt dan setelan Suno-nya, lalu lirik baru yang ditulis tanpa menyalin lirik aslinya.</p>
+<div class="price"><s>Rp150.000</s><b>Rp75.000</b><span>sekali bayar</span></div>
+<a class="btn" id="cta1" href="https://ratumelodi.myscalev.com/suno-audiodna">Ambil AudioDNA, Rp75.000</a>
+<p class="note">Garansi uang kembali 3 hari · Bisa di HP dan PC, tanpa instal</p>
+<figure class="shot"><img src="../sales-assets/style-prompt.png" width="777" height="926" alt="Style prompt dan Suno More Options di AudioDNA"><figcaption>Tampilan asli app: style prompt dan Suno More Options, tinggal klik Copy.</figcaption></figure>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Tahu lagunya. Nggak tahu cara menuliskannya.</h2>
+<p>Kamu sudah punya lagu acuan di kepala. Tapi begitu masuk Suno, prompt-nya ditebak-tebak, hasilnya meleset, coba lagi, meleset lagi.</p>
+<p>Belum lagi lirik, thumbnail, judul, dan deskripsi YouTube yang dikerjakan di tab berbeda. Banyak lagu akhirnya berhenti sebelum sempat diunggah.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Satu lagu referensi masuk, satu paket produksi keluar.</h2>
+<figure class="shot"><img src="../sales-assets/lyrics.jpg" width="766" height="911" loading="lazy" alt="Panel lirik baru di AudioDNA"><figcaption>Lirik baru lengkap dengan tag bagian Suno, siap tempel.</figcaption></figure>
+<figure class="shot"><img src="../sales-assets/composer.jpg" width="770" height="912" loading="lazy" alt="Hasil Composer di AudioDNA"><figcaption>Composer: dari ide, keluar genre, pilihan kreatif, dan style prompt.</figcaption></figure>
+<figure class="shot"><img src="../sales-assets/generate.jpg" width="779" height="919" loading="lazy" alt="Dua track hasil generate di AudioDNA"><figcaption>Generate di dalam app (opsional, kredit kie.ai): dua track, putar, unduh MP3.</figcaption></figure>
+<figure class="shot"><img src="../sales-assets/visual.jpg" width="739" height="920" loading="lazy" alt="Storyboard video klip di AudioDNA"><figcaption>Storyboard video klip: prompt visual dan per adegan untuk Veo atau Google Flow.</figcaption></figure>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Tiga langkah, dari referensi sampai siap upload</h2>
+<ol class="steps">
+<li><div><b>Masukkan lagu acuan.</b> Link YouTube publik atau file audio (MP3, WAV, M4A, FLAC).</div></li>
+<li><div><b>Salin ke Suno.</b> Style prompt, More Options, dan lirik baru ditempel ke Custom mode.</div></li>
+<li><div><b>Siapkan upload.</b> Salin prompt thumbnail dan paket YouTube: judul, deskripsi, hashtag, tag.</div></li>
+</ol>
+<p class="lede">Belum punya lagu acuan? Pakai <b>Composer</b>: tulis idemu, atau biarkan kosong, dan dapatkan lagu lengkap.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Semua bahan produksi, di satu tempat</h2>
+<ul class="feat" id="feat"></ul>
+<a class="btn" href="https://ratumelodi.myscalev.com/suno-audiodna">Ambil AudioDNA, Rp75.000</a>
+<p class="note">Sekali bayar. Akses dan update selama aplikasi aktif.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Yang perlu kamu siapkan</h2>
+<div class="need">
+<div><b>API key Gemini milik sendiri.</b> Bisa dibuat gratis di Google AI Studio dengan akun Google. Panduan langkah demi langkah ada di User Guide. Kuota mengikuti akun Google kamu.</div>
+<div><b>Akun Suno.</b> Akun gratis bisa.</div>
+<div><b>HP atau PC dengan browser.</b> Tanpa instalasi.</div>
+</div>
+<p class="small">API key tersimpan di browser kamu dan hanya dikirim ke Google, tidak lewat server AudioDNA.</p>
+</div></section>
+
+<section class="band alt" id="harga"><div class="wrap">
+<div class="card">
+<h2>Harga launching</h2>
+<div class="price"><s>Rp150.000</s><b>Rp75.000</b><span>sekali bayar</span></div>
+<ul>
+<li>Akses app AudioDNA, link dikirim lewat email setelah bayar</li>
+<li>User Guide PDF, Indonesia dan English</li>
+<li>Update selama aplikasi aktif</li>
+<li>Bantuan lewat WhatsApp, Threads, dan email</li>
+<li>Garansi uang kembali 3 hari</li>
+</ul>
+<a class="btn" href="https://ratumelodi.myscalev.com/suno-audiodna">Ambil AudioDNA, Rp75.000</a>
+<p class="note">Kuota Google, langganan Suno, atau kredit kie.ai (bila dipakai) mengikuti akun kamu sendiri.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Pertanyaan yang sering muncul</h2>
+<div id="faq"></div>
+</div></section>
+
+<section class="band hero end"><div class="wrap">
+<h2>Lagu acuannya sudah ada di kepala. Tinggal jadikan lagumu sendiri.</h2>
+<a class="btn" id="cta2" href="https://ratumelodi.myscalev.com/suno-audiodna">Ambil AudioDNA, Rp75.000</a>
+<p class="note">Garansi uang kembali 3 hari</p>
+<p class="small" style="margin-top:28px">Ada pertanyaan? WhatsApp 0815-4678-0155 · Threads @ratumelodi155</p>
+<p class="small">AudioDNA by Ratu Melodi adalah alat independen dan tidak berafiliasi dengan Suno, Google, Meta, OpenAI, atau kie.ai.</p>
+</div></section>
+
+<div class="sticky" id="bar"><div>Sekali bayar<br><b>Rp75.000</b></div><a class="btn" href="https://ratumelodi.myscalev.com/suno-audiodna">Ambil AudioDNA</a></div>
+<div style="height:80px"></div>
+
+<script>
+{
+const feats=[
+["Style prompt + More Options siap tempel","Tidak perlu lagi menebak istilah genre, vokal, instrumen, dan mix."],
+["Tempo dan key terukur","Dari file audio, angkanya dihitung langsung dari lagunya. Dari YouTube berupa perkiraan."],
+["Lirik baru yang dicek kemiripannya","Ditulis tanpa melihat lirik asli, lalu dibandingkan dengan frasa khas lagu referensi. Baris yang terlalu mirip ditulis ulang otomatis."],
+["86 bahasa, termasuk 13 bahasa daerah","Jawa, Sunda, Bali, Minang, Batak Toba, Betawi, Madura, Bugis, dan lainnya."],
+["Composer: lagu dari nol","Dari ide, atau dari form kosong."],
+["Prompt thumbnail dan background 16:9 & 9:16","Tempel ke Meta AI, Google Flow, atau ChatGPT."],
+["Storyboard video klip","Prompt per bagian lagu untuk klip AI sekitar 8 detik, misalnya Veo."],
+["Paket upload YouTube","Tiga judul, deskripsi dengan opsi lirik, hashtag, dan tag."],
+["Compare","Hasil Suno belum mirip? Bandingkan dengan referensi dan dapatkan style prompt revisi."],
+["Bonus: User Guide PDF","Indonesia dan English."]];
+document.getElementById('feat').innerHTML=feats.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
+const faq=[
+["Apakah ini untuk pemula?","Ya. Cukup punya lagu acuan (link YouTube atau file audio), atau sekadar ide untuk Composer."],
+["Kenapa butuh API key Gemini?","AudioDNA memakai engine milik Google untuk mendengarkan lagu. Dengan key milikmu sendiri, tidak ada langganan bulanan ke kami, dan key tidak pernah lewat server AudioDNA. Cara membuatnya ada di User Guide."],
+["Apakah harus punya Suno Pro?","Tidak. Hasilnya bisa ditempel di akun Suno gratis. Untuk monetisasi lagu, ikuti ketentuan lisensi Suno."],
+["Apakah hasilnya sama persis dengan lagu referensi?","Tidak, dan memang tidak ditujukan untuk itu. AudioDNA menangkap karakter suaranya sebagai acuan untuk lagu baru."],
+["Apakah lagunya dijamin bebas hak cipta?","Tidak ada alat yang bisa menjamin itu. AudioDNA membantu menjauhi lirik asli, tapi tetap periksa lagumu dan ikuti ketentuan Suno serta platform tempat kamu mengunggah."],
+["Apakah AudioDNA membuat gambar atau video?","Tidak. AudioDNA menulis prompt-nya. Gambar dan video dibuat di akun tool milikmu."],
+["Bisa generate lagu langsung di dalam app?","Bisa, kalau kamu punya kredit kie.ai. Ini opsional. Tanpa itu, salin saja hasilnya ke Suno."],
+["Apa yang saya terima setelah bayar?","Link app AudioDNA dan User Guide PDF, dikirim lewat email dan halaman receipt Scalev."],
+["Bagaimana garansinya?","Kalau tidak puas dalam 3 hari setelah pembelian, hubungi WhatsApp kami dan uangmu dikembalikan."]];
+document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+const bar=document.getElementById('bar');
+const seen=new Set();
+const io=new IntersectionObserver(es=>{for(const e of es){e.isIntersecting?seen.add(e.target):seen.delete(e.target)}bar.classList.toggle('on',seen.size===0)});
+for(const id of ['cta1','cta2','harga'])io.observe(document.getElementById(id));
+}
+</script>
+</body>
+</html>
